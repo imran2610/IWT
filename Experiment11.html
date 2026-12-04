@@ -1,0 +1,45 @@
+<!-- Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Types</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: darkblue;
+            font-family: Arial;
+        }
+
+        .internal {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Inline CSS -->
+    <h1 style="color: crimson;">
+        Inline CSS Heading
+    </h1>
+
+    <!-- Internal CSS -->
+    <h2>Internal CSS Heading</h2>
+
+    <p class="internal">
+        This paragraph uses an internal class rule.
+    </p>
+
+    <!-- External CSS -->
+    <p class="external">
+        This paragraph uses external CSS.
+    </p>
+
+</body>
+</html>
