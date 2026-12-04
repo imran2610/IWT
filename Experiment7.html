@@ -1,0 +1,76 @@
+<!-- Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validated Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <!-- Name Validation -->
+        <label>
+            Full Name:
+            <input type="text"
+                   name="name"
+                   required
+                   minlength="3"
+                   maxlength="30">
+        </label>
+        <br><br>
+
+        <!-- Email Validation -->
+        <label>
+            Email:
+            <input type="email"
+                   name="email"
+                   required>
+        </label>
+        <br><br>
+
+        <!-- Phone Number Validation -->
+        <label>
+            Phone:
+            <input type="tel"
+                   name="phone"
+                   pattern="[0-9]{10}"
+                   required>
+        </label>
+        <br><br>
+
+        <!-- Age Validation -->
+        <label>
+            Age:
+            <input type="number"
+                   name="age"
+                   min="16"
+                   max="60"
+                   required>
+        </label>
+        <br><br>
+
+        <!-- Password Validation -->
+        <label>
+            Password:
+            <input type="password"
+                   name="password"
+                   minlength="8"
+                   required>
+        </label>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+
+        <!-- Reset Button -->
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
