@@ -1,0 +1,57 @@
+<!-- Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimized College Event</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>College Fest 2026</h1>
+    </header>
+
+    <main>
+
+        <!-- Responsive Event Image -->
+        <picture>
+            <source
+                srcset="fest-small.webp"
+                media="(max-width: 600px)"
+                type="image/webp">
+
+            <source
+                srcset="fest-large.webp"
+                type="image/webp">
+
+            <img
+                src="fest-large.jpg"
+                alt="College festival stage"
+                loading="lazy"
+                width="800">
+        </picture>
+
+        <!-- Event Details -->
+        <h2>Event Highlights</h2>
+
+        <p>
+            Explore activities, workshops, and performances.
+        </p>
+
+        <!-- Event Video -->
+        <video controls preload="metadata" width="640">
+            <source src="fest.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+    </main>
+
+</body>
+</html>
