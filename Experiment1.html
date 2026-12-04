@@ -1,0 +1,45 @@
+# Experiment 1: Client-Server Architecture and HTTP
+
+## Aim
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+## Theory
+A browser acts as a client: it requests a resource from a web server using HTTP or HTTPS. The server processes the request and returns a response containing a status code, headers, and HTML content.
+
+The browser then renders that content and requests any linked stylesheets, scripts, images, and other resources.
+
+## Request-Response Cycle
+1. Enter a URL in the browser.
+2. The browser resolves the domain name and establishes a connection to the server.
+3. It sends an HTTP request with a method, path, headers, and sometimes a body.
+4. The server returns a status code, response headers, and content.
+5. The browser renders the page and requests its dependent resources.
+
+## Browser Observation Procedure
+1. Open Google Chrome.
+2. Visit https://www.google.com.
+3. Press `F12` to open Developer Tools.
+4. Select the **Network** panel.
+5. Reload the webpage.
+6. Select the main document request.
+7. Inspect **Headers**, **Response**, and **Timing**.
+8. Record the request method, status code, content type, and response headers.
+
+## Sample Observation
+
+| Property | Value |
+|---|---|
+| Request Method | GET |
+| Status Code | 200 OK |
+| Content Type | text/html |
+| Protocol | HTTPS |
+
+*Note: Actual values may vary depending on the webpage and browser session.*
+
+## Result
+Successfully studied Client–Server Architecture and observed HTTP requests and responses using Browser Developer Tools.
+
+## Tools Used
+- Google Chrome
+- Chrome Developer Tools
+- Network Panel
