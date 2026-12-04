@@ -1,0 +1,84 @@
+<!-- Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards</title>
+
+    <style>
+        /* Box Sizing */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f3f5;
+            padding: 25px;
+        }
+
+        /* Card Container */
+        .container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Card Styling */
+        .card {
+            width: 230px;
+            min-height: 220px;
+            background: white;
+            border: 1px solid #bbb;
+            padding: 18px;
+            margin: 8px;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            color: #244d70;
+        }
+
+        /* Button Styling */
+        button {
+            background: #244d70;
+            color: white;
+            border: 0;
+            padding: 10px 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Services</h1>
+
+    <div class="container">
+
+        <!-- First Card -->
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>Modern website layouts.</p>
+            <button>View</button>
+        </div>
+
+        <!-- Second Card -->
+        <div class="card">
+            <h2>Development</h2>
+            <p>Responsive web solutions.</p>
+            <button>View</button>
+        </div>
+
+        <!-- Third Card -->
+        <div class="card">
+            <h2>Support</h2>
+            <p>Website maintenance.</p>
+            <button>View</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
