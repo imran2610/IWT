@@ -1,0 +1,80 @@
+<!-- Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Effects</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        /* Card Styling */
+        .card {
+            width: 220px;
+            padding: 20px;
+            background: #e8f1fa;
+            border-radius: 10px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        /* Card Hover Effect */
+        .card:hover {
+            transform: translateY(-8px) scale(1.03);
+            background: #d3e6f7;
+        }
+
+        /* Button Styling */
+        button {
+            padding: 10px 18px;
+            transition: transform 0.2s;
+        }
+
+        /* Button Hover Effect */
+        button:hover {
+            transform: rotate(-3deg) scale(1.08);
+        }
+
+        /* Keyframe Animation */
+        @keyframes pulse {
+            0% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0.5;
+            }
+        }
+
+        h1 {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Animated Heading -->
+    <h1>Welcome to CSS Effects</h1>
+
+    <!-- Animated Card -->
+    <div class="card">
+        <h2>Animated Card</h2>
+        <p>Move the pointer over this card.</p>
+    </div>
+
+    <br>
+
+    <!-- Animated Button -->
+    <button>Hover Button</button>
+
+</body>
+</html>
