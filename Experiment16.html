@@ -1,0 +1,77 @@
+<!-- Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        /* Pseudo-Class: Hover */
+        a:hover {
+            color: crimson;
+        }
+
+        /* Pseudo-Class: Visited */
+        a:visited {
+            color: purple;
+        }
+
+        /* Pseudo-Class: Focus */
+        button:focus {
+            outline: 3px solid orange;
+        }
+
+        /* Pseudo-Element: Before */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-Element: After */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        .note::before {
+            content: "Note: ";
+            font-weight: bold;
+            color: teal;
+        }
+
+        .note::after {
+            content: " ✓";
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1>Web Technology</h1>
+
+    <!-- Note Paragraph -->
+    <p class="note">
+        Pseudo-elements add content through CSS.
+    </p>
+
+    <!-- Hyperlink -->
+    <a href="https://developer.mozilla.org/">
+        Open MDN
+    </a>
+
+    <br><br>
+
+    <!-- Button -->
+    <button>Focus or click me</button>
+
+</body>
+</html>
